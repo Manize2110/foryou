@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>С новым годом, любимость — для Арины</title>
+  <meta name="description" content="Новогодняя открытка для Арины: наша история, наши кадры, наше видео и одно большое признание.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2b0714">
+  <meta property="og:title" content="С новым годом, любимость">
+  <meta property="og:description" content="Новогодняя открытка для Арины от Ромы.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <script>
+    /* Шрифты лежат локально; при открытии файла с диска (file://) предзагрузка с crossorigin не нужна и даёт ошибку CORS — грузим их только по http(s). */
+    if (location.protocol !== 'file:') {
+      ['cormorant-garamond-cyrillic-500-normal.woff2', 'cormorant-garamond-cyrillic-500-italic.woff2', 'manrope-cyrillic-400-normal.woff2'].forEach(function (name) {
+        var link = document.createElement('link');
+        link.rel = 'preload';
+        link.as = 'font';
+        link.type = 'font/woff2';
+        link.crossOrigin = 'anonymous';
+        link.href = 'assets/fonts/' + name;
+        document.head.appendChild(link);
+      });
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Иконки -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
+    <symbol id="i-heart-line" viewBox="0 0 24 24"><path d="M12 20.3l-1.1-1C6.1 14.9 3 12 3 8.6 3 6 5 4 7.6 4c1.6 0 3.2.8 4.4 2.3C13.2 4.8 14.8 4 16.4 4 19 4 21 6 21 8.6c0 3.4-3.1 6.3-7.9 10.7l-1.1 1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8c.75 5.6 4.5 9.35 10.1 10.1v.2c-5.6.75-9.35 4.5-10.1 10.1h-.2C11.05 16.6 7.3 12.85 1.7 12.1v-.2C7.3 11.15 11.05 7.4 11.8 1.8h.2z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3l1.7 5.3L18 10l-5.3 1.7L11 17l-1.7-5.3L4 10l5.3-1.7L11 3z"/><path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m0 0l-6-6m6 6l-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5m0 0l-6 6m6-6l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.3 5.2c0-.8.9-1.3 1.6-.9l10.2 6.8c.6.4.6 1.4 0 1.8L9.9 19.7c-.7.4-1.6-.1-1.6-.9V5.2z"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5l5 4V5.5l-5 4H4z"/><path d="M15.5 8.5c1.9 1.9 1.9 5.1 0 7M18.2 6c3.3 3.3 3.3 8.7 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-volume-x" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5l5 4V5.5l-5 4H4z"/><path d="M16 9l5 6m0-6l-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M20 15v5h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M20.8 3.2L3.4 10.3c-.7.3-.7 1.3 0 1.6l5.9 2.3 2.3 5.9c.3.7 1.3.7 1.6 0l7.6-17.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.3 14.2l11.5-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5v14M15.5 5v14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- Верхние элементы управления: только иконки, без текста до заголовка -->
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progress-bar"></span></div>
+  <button class="audio-dock" type="button" id="audio-dock" data-music-toggle data-tooltip="включить музыку" aria-label="Включить музыку" aria-pressed="false">
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero grain" id="top" aria-labelledby="hero-title">
+      <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--two" aria-hidden="true"></div>
+      <svg class="icon hero__spark hero__spark--one sparkle" aria-hidden="true"><use href="#i-star"/></svg>
+      <svg class="icon hero__spark hero__spark--two sparkle" aria-hidden="true"><use href="#i-star"/></svg>
+      <svg class="icon hero__spark hero__spark--three sparkle" aria-hidden="true"><use href="#i-spark"/></svg>
+      <svg class="icon hero__spark hero__spark--four sparkle" aria-hidden="true"><use href="#i-star"/></svg>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title"><span class="hero__title-top">С новым годом,</span> <em class="hero__title-accent">любимость</em></h1>
+
+          <p class="hero__dedication">
+            <span>Для Арины</span>
+            <span class="hero__sep" aria-hidden="true"></span>
+            <span>от Ромы</span>
+          </p>
+
+          <p class="hero__lead">Пусть этот Новый год начнётся с улыбки. Внутри — наша история, тёплые кадры, письмо и кое-что ещё.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#between">
+              <span>Листать историю</span>
+              <svg class="icon btn__arrow" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
+            <button class="btn btn--ghost" type="button" data-music-toggle aria-pressed="false">
+              <span class="eq eq--small" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <span data-music-label>Включить музыку</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero__collage" role="group" aria-label="Наши фотографии">
+          <figure class="hero-card hero-card--left reveal" style="--delay:200ms">
+            <picture>
+              <source type="image/webp" srcset="assets/img/her-gaze-520.webp 520w, assets/img/her-gaze-1160.webp 1160w" sizes="(min-width: 900px) 220px, 30vw">
+              <img src="assets/img/her-gaze-520.webp" width="520" height="502" alt="Портрет Арины с длинными волосами" decoding="async">
+            </picture>
+          </figure>
+
+          <figure class="hero-card hero-card--main reveal" style="--delay:80ms">
+            <picture>
+              <source type="image/webp" srcset="assets/img/couple-cozy-520.webp 520w, assets/img/couple-cozy-1160.webp 1160w" sizes="(min-width: 900px) 420px, 56vw">
+              <img src="assets/img/couple-cozy-520.webp" width="520" height="390" alt="Наше самое близкое и уютное селфи вдвоём" fetchpriority="high" decoding="async">
+            </picture>
+            <span class="hero-card__heart" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
+          </figure>
+
+          <figure class="hero-card hero-card--right reveal" style="--delay:300ms">
+            <picture>
+              <source type="image/webp" srcset="assets/img/him-hoodie-520.webp 520w, assets/img/him-hoodie-1160.webp 1160w" sizes="(min-width: 900px) 200px, 26vw">
+              <img src="assets/img/him-hoodie-520.webp" width="520" height="693" alt="Рома в тёмном худи смотрит в камеру" decoding="async">
+            </picture>
+          </figure>
+
+          <div class="hero__stamp reveal" style="--delay:460ms" aria-hidden="true">
+            <svg class="stamp" viewBox="0 0 140 140">
+              <defs>
+                <path id="stamp-circle" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/>
+              </defs>
+              <circle cx="70" cy="70" r="67" fill="rgba(43,7,20,.72)" stroke="currentColor" stroke-width="1"/>
+              <circle cx="70" cy="70" r="42" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 5" opacity=".65"/>
+              <g class="stamp__ring">
+                <text class="stamp__text"><textPath href="#stamp-circle" startOffset="0">моя любимость · ты и я · моя любимость · ты и я · </textPath></text>
+              </g>
+              <use href="#i-heart" x="56" y="56" width="28" height="28" fill="#f0c98f"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#between" aria-label="Листать вниз">
+        <span>листай вниз</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ============ Бегущая строка ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>любимость</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>2026 → 2027</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>31.07.2026</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>сладких снов, любимость</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>уже второй Новый год вместе</span><svg class="icon"><use href="#i-heart"/></svg>
+        </div>
+        <div class="ticker__group">
+          <span>любимость</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>2026 → 2027</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>31.07.2026</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>сладких снов, любимость</span><svg class="icon"><use href="#i-heart"/></svg>
+          <span>уже второй Новый год вместе</span><svg class="icon"><use href="#i-heart"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 01 · МЕЖДУ НАМИ ============ -->
+    <section class="section between grain" id="between" aria-labelledby="between-title">
+      <div class="container">
+        <div class="between__grid">
+          <div class="between__copy">
+            <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>01 · между нами</p>
+            <h2 class="h2 between__title reveal" id="between-title" style="--delay:80ms">Почти <em>700 километров</em> — и всё равно ближе всех.</h2>
+            <p class="lead reveal" style="--delay:150ms">Один часовой пояс, два города и один общий чат, который начался 8 апреля 2025 года.</p>
+            <p class="body-text reveal" style="--delay:210ms">С тех пор мы успели пройти путь от твоего первого видео до нашей первой встречи — и научились быть рядом, даже когда между нами поезд и почти 700 километров.</p>
+            <p class="body-text reveal" style="--delay:260ms">Новый год мы встречаем уже второй раз вместе. И я всё так же считаю дни — до встречи и просто потому, что они у нас есть.</p>
+          </div>
+
+          <div class="route-card reveal" style="--delay:180ms" role="group" aria-label="Почти 700 километров между нами">
+            <div class="route-card__top">
+              <div class="route-card__city">
+                <span class="route-card__label">отсюда пишу</span>
+                <strong>я</strong>
+              </div>
+              <span class="route-card__seal" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
+              <div class="route-card__city route-card__city--right">
+                <span class="route-card__label">там моя любимость</span>
+                <strong>ты</strong>
+              </div>
+            </div>
+
+            <svg class="route" viewBox="0 0 520 150" aria-hidden="true" focusable="false">
+              <path class="route__path" d="M36 98 C 132 16, 208 142, 278 78 S 412 24, 484 72"/>
+              <circle class="route__halo" cx="36" cy="98" r="15"/>
+              <circle class="route__dot" cx="36" cy="98" r="6"/>
+              <circle class="route__halo" cx="484" cy="72" r="15"/>
+              <circle class="route__dot" cx="484" cy="72" r="6"/>
+              <g class="route__heart" transform="translate(279 78)">
+                <circle r="24" fill="#fbf3e8" stroke="rgba(143,29,58,.22)" stroke-width="1"/>
+                <use href="#i-heart" x="-11" y="-11" width="22" height="22" fill="#a82846"/>
+              </g>
+              <g class="route__spark" fill="#c6925a">
+                <use href="#i-star" x="150" y="36" width="12" height="12"/>
+                <use href="#i-star" x="404" y="102" width="10" height="10"/>
+                <use href="#i-spark" x="352" y="26" width="13" height="13"/>
+              </g>
+            </svg>
+
+            <div class="route-card__meta">
+              <span><b>≈ 700 км</b> по дорогам</span>
+              <span class="route-card__sep" aria-hidden="true"></span>
+              <span><b>1</b> часовой пояс</span>
+              <span class="route-card__sep" aria-hidden="true"></span>
+              <span><b>0</b> поводов сдаться</span>
+            </div>
+            <p class="route-card__note"><span>698&nbsp;км&nbsp;по&nbsp;дорогам · 585&nbsp;км&nbsp;напрямик&nbsp;·</span> <span>и&nbsp;ни&nbsp;одного&nbsp;лишнего</span></p>
+          </div>
+        </div>
+
+        <div class="stats reveal" role="list" aria-label="Наши числа">
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-days-since="2025-04-08">626</span>
+            <span class="stat__label">дней с нашего первого сообщения</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__num" data-days-since="2026-07-31">147</span>
+            <span class="stat__label">дней с нашей первой встречи</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__num">2-й</span>
+            <span class="stat__label">Новый год, который мы встречаем вместе</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 · ИСТОРИЯ ============ -->
+    <section class="section section--velvet story grain" id="story" aria-labelledby="story-title">
+      <div class="story__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--gold reveal"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>02 · наша история</p>
+            <h2 class="h2 reveal" id="story-title" style="--delay:80ms">Четыре даты, <em>которые всё изменили</em></h2>
+          </div>
+          <p class="lead lead--muted reveal" style="--delay:160ms">Не просто строчки из календаря. За каждой — момент, который я помню наизусть.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal" style="--delay:60ms">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="moment">
+              <p class="moment__date">08.04.2025</p>
+              <p class="moment__tag">первое сообщение</p>
+              <h3 class="moment__title">Всё началось с тебя</h3>
+              <p class="moment__text">Ты написала первой — и с того дня наш чат больше не замолкал. Кто бы знал, что одно сообщение станет началом нашей истории.</p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal" style="--delay:150ms">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="moment">
+              <p class="moment__date">31.07.2026</p>
+              <p class="moment__tag">первая встреча</p>
+              <h3 class="moment__title">Тот самый вечер</h3>
+              <p class="moment__text">Я ждал рядом и волновался, а потом ты пришла — и вечер сразу стал нашим. До сих пор помню это чувство.</p>
+              <blockquote class="moment__quote">«мне понравилось с тобой время проводить»<cite>твои слова в тот вечер</cite></blockquote>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal" style="--delay:240ms">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="moment">
+              <p class="moment__date">09.08.2026</p>
+              <p class="moment__tag">03:09 · первое «люблю»</p>
+              <h3 class="moment__title">Три слова в три часа ночи</h3>
+              <p class="moment__text">Я написал тебе: <span class="moment__mark">«просто знай, что я люблю тебя»</span>. С тех пор это мои самые любимые слова — и самые правдивые.</p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal" style="--delay:330ms">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="moment">
+              <p class="moment__date">31.12.2026</p>
+              <p class="moment__tag">сегодня · Новый год</p>
+              <h3 class="moment__title">Уже второй Новый год</h3>
+              <p class="moment__text">Почти 700 километров между нами — и всё равно ты ближе всех. Пусть следующий год будет к тебе так же щедр, как ты ко мне.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 03 · ВИДЕО ============ -->
+    <section class="section section--midnight film grain" id="film" aria-labelledby="film-title">
+      <div class="film__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="film__grid">
+          <div class="film__copy">
+            <p class="eyebrow eyebrow--gold reveal"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>03 · наше видео</p>
+            <h2 class="h2 reveal" id="film-title" style="--delay:80ms">Целая вселенная — <em>в одних объятиях</em></h2>
+            <p class="lead lead--muted reveal" style="--delay:150ms">31 июля 2026. Тот самый вечер нашей первой встречи, который хочется пересматривать каждую зиму.</p>
+            <blockquote class="film__quote reveal" style="--delay:220ms">
+              «мне понравилось с тобой время проводить»
+              <cite>— ты, в тот самый вечер</cite>
+            </blockquote>
+            <p class="film__small reveal" style="--delay:280ms">15 секунд, в которых помещается всё, ради чего стоит ждать встречи.</p>
+          </div>
+
+          <div class="film__player-wrap reveal" style="--delay:200ms">
+            <div class="phone" id="phone">
+              <video class="phone__video" id="hug-video" poster="assets/video/first-hug-poster.webp" preload="metadata" playsinline loop>
+                <source src="assets/video/first-hug.mp4" type="video/mp4">
+                Твоё устройство не показывает видео здесь, но его можно открыть отдельно: assets/video/first-hug.mp4.
+              </video>
+              <div class="phone__shade" aria-hidden="true"></div>
+              <span class="phone__badge">31.07.2026 <i aria-hidden="true"></i> наша первая встреча</span>
+              <button class="phone__mute" type="button" id="video-mute" aria-label="Выключить звук" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg>
+              </button>
+              <button class="phone__play" type="button" id="video-play" aria-label="Смотреть видео со звуком">
+                <span class="phone__play-icon"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span>
+                <span class="phone__play-text" id="video-play-text">Смотреть со звуком</span>
+              </button>
+              <div class="phone__progress" aria-hidden="true"><span id="video-progress"></span></div>
+            </div>
+            <p class="film__hand reveal" style="--delay:360ms">самое тёплое видео на свете</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 · НАШИ КАДРЫ ============ -->
+    <section class="section scrapbook-section grain" id="scrapbook" aria-labelledby="scrapbook-title">
+      <div class="scrapbook-section__watermark" aria-hidden="true">любимость</div>
+      <div class="container">
+        <div class="section-head section-head--split section-head--align-end">
+          <div>
+            <p class="eyebrow reveal"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>04 · наши кадры</p>
+            <h2 class="h2 reveal" id="scrapbook-title" style="--delay:80ms">Кадры, которые <em>я храню</em></h2>
+          </div>
+          <p class="lead reveal" style="--delay:160ms">Каждый — маленькая глава. Нажми на любой, чтобы открыть его во весь экран и рассмотреть поближе.</p>
+        </div>
+
+        <div class="scrapbook" id="scrapbook-grid">
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-14-1100.webp" data-caption="Локоны" style="--delay:0ms" aria-label="Открыть фото: Локоны">
+            <img src="assets/img/album-14-480.webp" srcset="assets/img/album-14-480.webp 480w, assets/img/album-14-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Портрет девушки с волнистыми волосами" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-01-1100.webp" data-caption="У озера" style="--delay:30ms" aria-label="Открыть фото: У озера">
+            <img src="assets/img/album-01-480.webp" srcset="assets/img/album-01-480.webp 480w, assets/img/album-01-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Рома на берегу лесного озера" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid polaroid--favorite reveal" type="button" data-full="assets/img/her-best-1160.webp" data-caption="Моя любимость" style="--delay:60ms" aria-label="Открыть фото: Моя любимость — любимый кадр">
+            <span class="photo-frame__heart" aria-hidden="true"><svg class="icon"><use href="#i-heart"/></svg></span>
+            <img src="assets/img/her-best-520.webp" srcset="assets/img/her-best-520.webp 520w, assets/img/her-best-1160.webp 1160w" sizes="(min-width: 1080px) 340px, (min-width: 700px) 48vw, 62vw" width="520" height="512" alt="Арина смотрит в камеру и показывает два пальца" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/couple-evening-1160.webp" data-caption="Рядом с тобой — уже дом" style="--delay:60ms" aria-label="Открыть фото: Рядом с тобой — уже дом">
+            <img src="assets/img/couple-evening-520.webp" srcset="assets/img/couple-evening-520.webp 520w, assets/img/couple-evening-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="390" alt="Наше селфи вдвоём на улице у кирпичного дома" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-06-1100.webp" data-caption="Котики с сердечками" style="--delay:90ms" aria-label="Открыть фото: Котики с сердечками">
+            <img src="assets/img/album-06-480.webp" srcset="assets/img/album-06-480.webp 480w, assets/img/album-06-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="360" alt="Рисунок в блокноте: два котика с сердечками в волосах" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/him-cap-1160.webp" data-caption="Ну привет" style="--delay:120ms" aria-label="Открыть фото: Ну привет">
+            <img src="assets/img/him-cap-520.webp" srcset="assets/img/him-cap-520.webp 520w, assets/img/him-cap-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="693" alt="Рома в чёрной кепке и тёмной футболке" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-11-1100.webp" data-caption="Белое и воздушное" style="--delay:150ms" aria-label="Открыть фото: Белое и воздушное">
+            <img src="assets/img/album-11-480.webp" srcset="assets/img/album-11-480.webp 480w, assets/img/album-11-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="343" height="480" alt="Девушка в белом топе сидит у стены с цветочным узором" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-13-1100.webp" data-caption="Египет и мороженое" style="--delay:180ms" aria-label="Открыть фото: Египет и мороженое">
+            <img src="assets/img/album-13-480.webp" srcset="assets/img/album-13-480.webp 480w, assets/img/album-13-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="360" alt="Рома под пляжным зонтиком ест мороженое" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/bunny-meme-1160.webp" data-caption="Мы в формате зайчиков" style="--delay:210ms" aria-label="Открыть фото: Мы в формате зайчиков">
+            <img src="assets/img/bunny-meme-520.webp" srcset="assets/img/bunny-meme-520.webp 520w, assets/img/bunny-meme-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="509" alt="Наш шуточный мем: два белых зайчика с нашими лицами, розами и сердечками" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-04-1100.webp" data-caption="Котик одобряет" style="--delay:30ms" aria-label="Открыть фото: Котик одобряет">
+            <img src="assets/img/album-04-480.webp" srcset="assets/img/album-04-480.webp 480w, assets/img/album-04-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="468" height="480" alt="Рома с зубочисткой во рту и наклейкой с котиком" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/couple-cozy-1160.webp" data-caption="Смешные, сонные, свои" style="--delay:60ms" aria-label="Открыть фото: Смешные, сонные, свои">
+            <img src="assets/img/couple-cozy-520.webp" srcset="assets/img/couple-cozy-520.webp 520w, assets/img/couple-cozy-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="390" alt="Наше самое близкое и уютное селфи вдвоём" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-17-1100.webp" data-caption="Светлый кадр" style="--delay:90ms" aria-label="Открыть фото: Светлый кадр">
+            <img src="assets/img/album-17-480.webp" srcset="assets/img/album-17-480.webp 480w, assets/img/album-17-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="460" alt="Селфи девушки в белой футболке" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-02-1100.webp" data-caption="В очках" style="--delay:120ms" aria-label="Открыть фото: В очках">
+            <img src="assets/img/album-02-480.webp" srcset="assets/img/album-02-480.webp 480w, assets/img/album-02-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Рома в очках на фоне осенних деревьев" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/her-curls-1160.webp" data-caption="Твои кудри — отдельное волшебство" style="--delay:150ms" aria-label="Открыть фото: Твои кудри — отдельное волшебство">
+            <img src="assets/img/her-curls-520.webp" srcset="assets/img/her-curls-520.webp 520w, assets/img/her-curls-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="505" alt="Арина с крупными локонами в чёрном топе" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-07-1100.webp" data-caption="Бумажные мы" style="--delay:180ms" aria-label="Открыть фото: Бумажные мы">
+            <img src="assets/img/album-07-480.webp" srcset="assets/img/album-07-480.webp 480w, assets/img/album-07-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="360" alt="Бумажная вырезка с рисунком улыбающихся девушки и парня" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-12-1100.webp" data-caption="Девчонки" style="--delay:40ms" aria-label="Открыть фото: Девчонки">
+            <img src="assets/img/album-12-480.webp" srcset="assets/img/album-12-480.webp 480w, assets/img/album-12-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Две девушки стоят рядом и смотрят в камеру сверху" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/him-hoodie-1160.webp" data-caption="Твой Рома" style="--delay:70ms" aria-label="Открыть фото: Твой Рома">
+            <img src="assets/img/him-hoodie-520.webp" srcset="assets/img/him-hoodie-520.webp 520w, assets/img/him-hoodie-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="693" alt="Рома в тёмном худи смотрит в камеру" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-15-1100.webp" data-caption="Смешинка" style="--delay:100ms" aria-label="Открыть фото: Смешинка">
+            <img src="assets/img/album-15-480.webp" srcset="assets/img/album-15-480.webp 480w, assets/img/album-15-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="448" alt="Селфи девушки с высунутым языком" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/couple-park-1160.webp" data-caption="Моя любимая фотография нас" style="--delay:130ms" aria-label="Открыть фото: Моя любимая фотография нас">
+            <img src="assets/img/couple-park-520.webp" srcset="assets/img/couple-park-520.webp 520w, assets/img/couple-park-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="390" alt="Наше селфи вдвоём на улице" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-16-1100.webp" data-caption="Школьные будни" style="--delay:160ms" aria-label="Открыть фото: Школьные будни">
+            <img src="assets/img/album-16-480.webp" srcset="assets/img/album-16-480.webp 480w, assets/img/album-16-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="270" height="480" alt="Рома в классе в кепке с номером 67" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/her-gaze-1160.webp" data-caption="Взгляд, в котором тепло" style="--delay:190ms" aria-label="Открыть фото: Взгляд, в котором тепло">
+            <img src="assets/img/her-gaze-520.webp" srcset="assets/img/her-gaze-520.webp 520w, assets/img/her-gaze-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="502" alt="Портрет Арины с длинными волосами, она смотрит прямо в камеру" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid polaroid--row4-start reveal" type="button" data-full="assets/img/album-05-1100.webp" data-caption="Ростикс на прогулке" style="--delay:30ms" aria-label="Открыть фото: Ростикс на прогулке">
+            <img src="assets/img/album-05-480.webp" srcset="assets/img/album-05-480.webp 480w, assets/img/album-05-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Рома с напитком и коробкой из Ростикса на городской улице" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-19-1100.webp" data-caption="Нарисованные мы" style="--delay:60ms" aria-label="Открыть фото: Нарисованные мы">
+            <img src="assets/img/album-19-480.webp" srcset="assets/img/album-19-480.webp 480w, assets/img/album-19-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="360" alt="Карандашный рисунок: два улыбающихся лица, парень и девушка" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-09-1100.webp" data-caption="Загадочный взгляд" style="--delay:90ms" aria-label="Открыть фото: Загадочный взгляд">
+            <img src="assets/img/album-09-480.webp" srcset="assets/img/album-09-480.webp 480w, assets/img/album-09-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="480" alt="Портрет девушки с тёмным макияжем и волосами, собранными в пучок" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/couple-close-1160.webp" data-caption="Самый родной человек" style="--delay:120ms" aria-label="Открыть фото: Самый родной человек">
+            <img src="assets/img/couple-close-520.webp" srcset="assets/img/couple-close-520.webp 520w, assets/img/couple-close-1160.webp 1160w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="520" height="520" alt="Наше селфи вдвоём в парке: Арина на переднем плане, Рома рядом" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid polaroid--tablet-last-row reveal" type="button" data-full="assets/img/album-18-1100.webp" data-caption="Доставка любви" style="--delay:150ms" aria-label="Открыть фото: Доставка любви">
+            <img src="assets/img/album-18-480.webp" srcset="assets/img/album-18-480.webp 480w, assets/img/album-18-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Рома на фоне фотозоны «Магнит доставка»" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-08-1100.webp" data-caption="Сонные человечки" style="--delay:180ms" aria-label="Открыть фото: Сонные человечки">
+            <img src="assets/img/album-08-480.webp" srcset="assets/img/album-08-480.webp 480w, assets/img/album-08-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="480" height="360" alt="Бумажная вырезка с рисунком двух человечков с закрытыми глазами" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+
+          <button class="polaroid reveal" type="button" data-full="assets/img/album-03-1100.webp" data-caption="Примерка" style="--delay:210ms" aria-label="Открыть фото: Примерка">
+            <img src="assets/img/album-03-480.webp" srcset="assets/img/album-03-480.webp 480w, assets/img/album-03-1100.webp 1100w" sizes="(min-width: 1080px) 160px, (min-width: 700px) 24vw, 31vw" width="360" height="480" alt="Рома в магазине с чёрным ободком на голове" loading="lazy" decoding="async">
+            <span class="polaroid__zoom" aria-hidden="true"><svg class="icon"><use href="#i-expand"/></svg></span>
+          </button>
+        </div>
+
+        <p class="album__closing reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>
+          <span>и ещё целая жизнь <em>впереди</em></span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 05 · СЛОВАРЬ ============ -->
+    <section class="section section--wine lexicon grain" id="lexicon" aria-labelledby="lexicon-title">
+      <div class="lexicon__letter" aria-hidden="true">Л</div>
+      <div class="container">
+        <div class="lexicon__grid">
+          <div class="lexicon__intro">
+            <p class="eyebrow eyebrow--gold reveal"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>05 · наш словарь</p>
+            <h2 class="h2 reveal" id="lexicon-title" style="--delay:80ms">Слова, которые <em>понятны только нам</em></h2>
+            <p class="lead lead--muted reveal" style="--delay:150ms">В обычном мире они значат одно. В нашем — совсем другое.</p>
+            <p class="lexicon__hand reveal" style="--delay:220ms">начнём с самого главного <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></p>
+          </div>
+
+          <div class="lexicon__entries">
+            <article class="entry entry--main reveal" style="--delay:80ms">
+              <div class="entry__head"><span class="entry__num">01</span><h3 class="entry__word entry__word--main">любимость</h3><svg class="icon entry__heart" aria-hidden="true"><use href="#i-heart"/></svg></div>
+              <p class="entry__def">Так я называю тебя, когда слов «любимая» и «родная» уже не хватает. Слово существует только для одного человека на свете — для тебя.</p>
+            </article>
+            <article class="entry reveal" style="--delay:140ms">
+              <div class="entry__head"><span class="entry__num">02</span><h3 class="entry__word">кайфик</h3></div>
+              <p class="entry__def">Маленький уютный момент, который хочется сохранить. Например, вечер, когда можно просто болтать ни о чём и никуда не спешить.</p>
+            </article>
+            <article class="entry reveal" style="--delay:200ms">
+              <div class="entry__head"><span class="entry__num">03</span><h3 class="entry__word">лега</h3></div>
+              <p class="entry__def">Высшая оценка: «одобрено, засчитано, всё отлично». Звучит куда лучше любого «идеально».</p>
+            </article>
+            <article class="entry reveal" style="--delay:260ms">
+              <div class="entry__head"><span class="entry__num">04</span><h3 class="entry__word">приятность</h3></div>
+              <p class="entry__def">Тёплое «мне приятно», только в квадрате. То, что хочется говорить тебе как можно чаще.</p>
+            </article>
+            <article class="entry reveal" style="--delay:320ms">
+              <div class="entry__head"><span class="entry__num">05</span><h3 class="entry__word entry__word--long">сладких снов, любимость</h3></div>
+              <p class="entry__def">Мой любимый способ сказать «я рядом», даже когда ты уже засыпаешь, а я ещё нет.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · 12 ПРИЧИН ============ -->
+    <section class="section section--midnight reasons grain" id="reasons" aria-labelledby="reasons-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow eyebrow--gold reveal"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>06 · двенадцать причин</p>
+          <h2 class="h2 reveal" id="reasons-title" style="--delay:80ms">12 причин сказать <em>«люблю»</em></h2>
+          <p class="lead lead--muted reveal" style="--delay:150ms">Маленький список, который можно было бы продолжать бесконечно. Нажимай на карточки — и забирай каждую причину себе.</p>
+        </div>
+
+        <div class="reasons__bar reveal" style="--delay:200ms">
+          <p class="reasons__progress" id="reasons-progress" aria-live="polite">Открыто <b>0</b> из 12</p>
+          <button class="btn btn--ghost btn--small" type="button" id="reasons-toggle-all" aria-pressed="false"><span>Раскрыть все</span></button>
+        </div>
+
+        <div class="reasons__grid" id="reasons-grid">
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:0ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">01</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 01</span><span class="reason__text">За твой смех — он делает любой мой день добрее.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:50ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">02</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 02</span><span class="reason__text">За твоё «сладких снов, любимость» — лучшие слова перед сном.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:100ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">03</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 03</span><span class="reason__text">За «кайфик» и «приятность» — наш собственный язык.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:150ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">04</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 04</span><span class="reason__text">За твои кудри — в них можно потеряться и найти что-то очень красивое.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:0ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">05</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 05</span><span class="reason__text">За твой взгляд — в нём можно согреться даже в холодный вечер.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:50ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">06</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 06</span><span class="reason__text">За твои рисунки — в них столько же тепла, сколько в тебе самой.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:100ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">07</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 07</span><span class="reason__text">За твои видео — их хочется пересматривать даже спустя время.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:150ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">08</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 08</span><span class="reason__text">За твои объятия — в них сразу становится спокойно и тепло.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:0ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">09</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 09</span><span class="reason__text">За то, что ты — моя первая мысль утром и последняя перед сном.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:50ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">10</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 10</span><span class="reason__text">За то, что даже 700 километров не сделали нас дальше.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:100ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">11</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 11</span><span class="reason__text">За твоё «я тебя очень сильно люблю» — готов слышать это вечно.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+          <button class="reason reveal" type="button" aria-expanded="false" style="--delay:150ms">
+            <span class="reason__inner" aria-hidden="true">
+              <span class="reason__face reason__front"><span class="reason__num">12</span><svg class="icon reason__heart"><use href="#i-heart-line"/></svg><span class="reason__hint">открыть</span></span>
+              <span class="reason__face reason__back"><span class="reason__small">причина 12</span><span class="reason__text">За то, что ты — это ты. За Аришу. За мою любимость.</span><svg class="icon reason__back-heart"><use href="#i-heart"/></svg></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 · ПИСЬМО ============ -->
+    <section class="section section--velvet letter-section grain" id="letter" aria-labelledby="letter-title">
+      <div class="letter-section__decor letter-section__decor--one" aria-hidden="true"></div>
+      <div class="letter-section__decor letter-section__decor--two" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow eyebrow--gold reveal"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>07 · письмо</p>
+          <h2 class="h2 reveal" id="letter-title" style="--delay:80ms">Письмо, которое я хотел сказать <em>вслух</em></h2>
+          <p class="lead lead--muted reveal" style="--delay:150ms">Без повода. Просто потому что есть ты.</p>
+        </div>
+
+        <div class="letter-wrap reveal" style="--delay:180ms">
+          <article class="letter" aria-label="Письмо от Ромы для Арины">
+            <div class="letter__meta">
+              <div class="letter__place">
+                <span>31 декабря 2026</span>
+                <span>новогодняя ночь</span>
+              </div>
+              <div class="letter__stamp" aria-hidden="true">
+                <span class="letter__stamp-top">для тебя</span>
+                <svg class="icon"><use href="#i-heart"/></svg>
+                <span class="letter__stamp-bottom">с любовью</span>
+              </div>
+            </div>
+
+            <p class="letter__salute">Ариша</p>
+
+            <p>Пишу тебе через расстояния — туда, где живёт моя любимость. Между нами почти 700 километров, но ты всё равно ближе всех.</p>
+
+            <p>Этот год был по-настоящему особенным — я тебя полюбил, мы встретились и начали встречаться. Спасибо, что ты есть. Дальше — больше.</p>
+
+            <p>Спасибо тебе за смех, за твои «сладких снов, любимость», за каждый кадр, каждое видео и каждое тёплое слово. Спасибо, что ты рядом — пусть даже между нами расстояния.</p>
+
+            <p>Пусть новый год принесёт тебе всё, что ты загадаешь. А я обещаю быть рядом, беречь тебя и делать так, чтобы ты улыбалась как можно чаще. И да — скоро увидимся. Я приеду.</p>
+
+            <p>Крепко обнимаю. С новым годом, моя любимость!</p>
+
+            <div class="letter__footer">
+              <div class="letter__sign">
+                <span class="letter__sign-small">твой</span>
+                <span class="letter__sign-name">Рома</span>
+              </div>
+              <div class="seal" aria-hidden="true">
+                <span class="seal__ring"></span>
+                <svg class="icon"><use href="#i-heart"/></svg>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 · ЖЕЛАНИЕ И САЛЮТ ============ -->
+    <section class="finale grain" id="wish" aria-labelledby="wish-title">
+      <canvas class="finale__canvas" id="fireworks" aria-hidden="true"></canvas>
+      <div class="finale__shooting" id="wish-star" aria-hidden="true"></div>
+
+      <div class="container finale__container">
+        <div class="finale__content">
+          <p class="eyebrow eyebrow--gold reveal"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>08 · новогоднее чудо</p>
+          <h2 class="h2 reveal" id="wish-title" style="--delay:80ms">Загадай желание — <em>я уже загадал</em></h2>
+          <p class="lead lead--muted reveal" style="--delay:150ms">Напиши самое заветное. Оно улетит в небо вместе с нашим салютом — и прилетит Роме в Telegram.</p>
+
+          <form class="wish-form reveal" id="wish-form" novalidate style="--delay:210ms">
+            <label class="sr-only" for="wish-input">Твоё желание</label>
+            <div class="wish-form__row">
+              <input class="wish-form__input" id="wish-input" name="wish" type="text" maxlength="140" placeholder="Например: поскорее обняться…" autocomplete="off" enterkeyhint="done" required aria-describedby="wish-hint">
+              <button class="btn btn--primary wish-form__submit" type="submit">
+                <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+                <span>Запустить желание</span>
+              </button>
+            </div>
+            <div class="wish-form__meta">
+              <p class="wish-form__hint" id="wish-hint" role="status" aria-live="polite">Желание прилетит Роме в Telegram ✨</p>
+              <button class="wish-form__just" type="button" id="fireworks-only">Просто зажечь салют</button>
+            </div>
+          </form>
+
+          <p class="finale__reply" id="wish-reply" aria-live="polite"></p>
+
+          <div class="wish-share" id="wish-share" role="region" aria-label="Отправить желание Роме" hidden>
+            <p class="wish-share__text" id="wish-share-text">Отправляю желание Роме в Telegram…</p>
+            <div class="wish-share__actions">
+              <a class="btn btn--primary" id="wish-send-tg" href="https://t.me/share/url?url=https%3A%2F%2Ft.me" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+                <span>Отправить Роме в Telegram</span>
+              </a>
+              <button class="btn btn--ghost" type="button" id="wish-copy">Скопировать желание</button>
+            </div>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="footer__brand">С новым годом, <em>любимость</em></div>
+          <div class="footer__meta">
+            <span>2026 → 2027</span>
+          </div>
+          <p class="footer__note">сделано с любовью · для Арины</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Просмотр фото -->
+  <dialog class="lightbox" id="lightbox" aria-label="Галерея наших кадров">
+    <div class="lightbox__stage">
+      <button class="lightbox__btn lightbox__close" type="button" id="lightbox-close" aria-label="Закрыть галерею">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <button class="lightbox__btn lightbox__nav lightbox__nav--prev" type="button" id="lightbox-prev" aria-label="Предыдущее фото">
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+      </button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightbox-img" src="" alt="">
+        <figcaption class="lightbox__caption">
+          <span class="lightbox__title" id="lightbox-title"></span>
+          <span class="lightbox__count" id="lightbox-count"></span>
+        </figcaption>
+      </figure>
+      <button class="lightbox__btn lightbox__nav lightbox__nav--next" type="button" id="lightbox-next" aria-label="Следующее фото">
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Кнопка «наверх» -->
+  <button class="to-top" type="button" id="to-top" aria-label="Наверх" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+  </button>
+
+  <!-- Снег и музыка -->
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+  <audio id="music" src="assets/audio/valentin-strykalo-kladbishche-samoletov.mp3" data-playlist="assets/audio/valentin-strykalo-kladbishche-samoletov.mp3|assets/audio/tvoi-glaza.mp3" autoplay preload="auto"></audio>
+
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; translate: none !important; }
+      .reason__inner { transform: none !important; }
+      .reason__back { position: relative !important; transform: none !important; opacity: 1 !important; }
+      .reason__front { display: none !important; }
+      .reason { height: auto !important; aspect-ratio: auto !important; }
+    </style>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
